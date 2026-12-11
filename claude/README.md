@@ -6,9 +6,9 @@ Stuff Claude made in this repo (kept in this folder so it doesn't clash with Cha
 
 ## Running on Render
 
-Create a **Web Service** from this repo (Node runtime) and set only:
+Create a **Web Service** from this repo and change only these two:
 
 - Build command: `echo "no build needed"`
-- Start command: `node claude/server.js`
+- Start command: `python3 claude/server.py`
 
-No dependencies. Opening the site URL goes straight to Orbit Hopper.
+Uses only Python's standard library, so no Node and nothing to install. Opening the site URL goes straight to Orbit Hopper.
