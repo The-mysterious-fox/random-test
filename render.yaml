@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: orbit-hopper
+    runtime: python
+    plan: free
+    branch: main
+    buildCommand: echo "no build needed"
+    startCommand: python3 claude/server.py
+    healthCheckPath: /healthz
+    autoDeploy: true
